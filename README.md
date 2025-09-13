@@ -5,32 +5,29 @@
 
 ## 🎓 About Me
 
-I'm a doctoral researcher at Tampere University, specializing in **machine learning for audio-language understanding and
-multimodal modeling**. My passion is building AI systems that can interpret and respond to sound and language in ways
-that bring real-world value.
+I am a Machine Learning Researcher and PhD candidate at Tampere University, specializing in Signal Processing and
+Machine Learning.
 
-Before entering research, I spent 7+ years as a **software engineer**, where I gained deep experience in scalable system
-design and practical problem-solving. Today, I work at the intersection of **ML research and software engineering**,
-combining scientific depth with hands-on development to create robust, efficient AI applications.
+My research focuses on **multimodal learning**, **representation learning**, and **audio understanding**. My work
+involves developing and optimizing deep learning models for audio classification, sound event detection, multimodal
+alignment/grounding, and cross-modal information retrieval.
 
 ## 🧠 Research Interests
 
 - 🎧 Machine Learning for Audio Understanding (classification, detection, retrieval, generation)
 - 🔍 Self-Supervised Representation Learning
-- 🔄 Multimodal Learning (audio + text/vision)
+- 🔄 Multimodal Learning (audio + text + image + video)
 - 🧩 Low-Resource Learning (zero-shot, few-shot)
 
-## 🛠️ Skills & Tools
+## 🛠️ Tech Stack
 
-- 💻 **Programming**: Python, Java, Scala, JavaScript, SQL, C/C++, R, Matlab, LaTeX, GDScript
-- ⚛️ **Machine Learning**: PyTorch, TensorFlow, scikit-learn, Ray Tune, MLflow, Spark
+- 💻 **Programming**: Python, Java, JavaScript, SQL, GDScript
+- ⚛️ **Machine Learning**: PyTorch, TensorFlow, scikit-learn, Ray Tune, MLflow
 - 🗣️ **Audio & NLP**: librosa, torchaudio, NLTK
 - 📊 **Data Analysis**: NumPy, SciPy, Pandas, Jupyter, Matplotlib
-- 🌐 **Web, Backend & Architectures**: Java EE, Spring, Hibernate, Django, Flask, RESTful APIs, Microservices,
-  Event-Driven Architectures
+- 🌐 **Web & Backend**: Java EE, Spring, Hibernate, Django, Flask, Gradio
 - 📱 **GUI & Game Development**: PySide6, Godot Engine
-- 🛢️ **Databases & DevOps**: MySQL, PostgreSQL, Linux, Docker, Git
-- ⚙️ **Concurrency & Systems**: Multi-threaded Programming, HPC
+- ⚙️ **Databases & DevOps**: MySQL, PostgreSQL, Linux, Docker, Git
 
 ## 🧪 Featured Projects
 
@@ -49,9 +46,10 @@ combining scientific depth with hands-on development to create robust, efficient
 
 ## 💬 Let's Connect
 
-Happy to discuss **multimodal ML**, **applied AI**, or the challenges of building multimodal AI systems. Whether you're
+Happy to discuss **multimodal ML**, **applied AI**, or the challenges of building scalable AI systems. Whether you're
 hacking on a side project, exploring new ideas, or working in research — feel free to reach out, I'd love to exchange
 thoughts!
 
-📫 **Email**: huang.xie@outlook.com
+📫 **Email**: huang.xie@outlook.com  
+🔗 **Google Scholar**: [scholar.google.com/citations?user=_wmP81AAAAAJ](https://scholar.google.com/citations?user=_wmP81AAAAAJ)  
 🔗 **LinkedIn**: [linkedin.com/in/huang-xie-28b7872bb](https://linkedin.com/in/huang-xie-28b7872bb/)
