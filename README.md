@@ -5,19 +5,8 @@
 
 ## 🎓 About Me
 
-I am a Machine Learning Researcher and PhD candidate at Tampere University, specializing in Signal Processing and
-Machine Learning.
-
-My research focuses on **multimodal learning**, **representation learning**, and **audio understanding**. My work
-involves developing and optimizing deep learning models for audio classification, sound event detection, multimodal
-alignment/grounding, and cross-modal information retrieval.
-
-## 🧠 Research Interests
-
-- 🎧 Machine Learning for Audio Understanding (classification, detection, retrieval, generation)
-- 🔍 Self-Supervised Representation Learning
-- 🔄 Multimodal Learning (audio + text + image + video)
-- 🧩 Low-Resource Learning (zero-shot, few-shot)
+- 🌱 PhD in Signal Processing and Machine Learning
+- ✨ Ex-Software Engineer in Web Development
 
 ## 🛠️ Tech Stack
 
