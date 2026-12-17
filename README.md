@@ -11,12 +11,13 @@
 ## 🛠️ Tech Stack
 
 - 💻 **Programming**: Python, Java, JavaScript, SQL, GDScript
-- ⚛️ **Machine Learning**: PyTorch, TensorFlow, scikit-learn, Ray Tune, MLflow
-- 🗣️ **Audio & NLP**: librosa, torchaudio, NLTK
+- ⚛️ **Machine Learning**: PyTorch, scikit-learn, Ray Tune, MLflow
+- 🗣️ **Audio & Video & NLP**: librosa, torchaudio, NLTK, FFmpeg
 - 📊 **Data Analysis**: NumPy, SciPy, Pandas, Jupyter, Matplotlib
-- 🌐 **Web & Backend**: Java EE, Spring, Hibernate, Django, Flask, Gradio
+- 🌐 **Web & Backend**: Java EE, Spring, Hibernate, Django, Flask, FastAPI
 - 📱 **GUI & Game Development**: PySide6, Godot Engine
-- ⚙️ **Databases & DevOps**: MySQL, PostgreSQL, Linux, Docker, Git
+- ⚙️ **DevOps**: Linux, Kubernetes, Docker, Apptainer
+- 🛢️ **Databases**: MySQL, PostgreSQL
 
 ## 🧪 Featured Projects
 
